@@ -32,7 +32,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 
 * `Ctrl` `d` on Windows/Linux, or `Command` `d` on OS X = Quick Add Next.
 * `Click the word` `Alt` `F3` on Windows/Linux, or `Click the word` `Ctrl` `Command` `g` on OS X = Find All
-    ![Alt text](Screenshots/quick-find-all.gif)
+    ![Alt text](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/quick-find-all.gif)
 * `Ctrl` `Shift` `l` or `Command` `Shift` `l` on OS X = Splitting the Selection into Lines
 * `Ctrl` `k`, `Ctrl` `d` on Windows/Linux, or `Command` `k` `Command` `d` on OS X = Quick Skip Next
     * if you go too far, use Undo Selection (`Ctrl` `u`, or `Command` `u` on OS X) to step backwards
