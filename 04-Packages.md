@@ -91,7 +91,7 @@ Emmet is the most essential plugin for web-developers, it helps you write HTML a
 
 Open a Color Picker in Sublime Text.
 
-![Windows screenshot](http://i.minus.com/iY1DDCRG5TsyR.png)
+![MAC OS screenshot](http://i.minus.com/i5KI6SBAfs7Qk.png)
 
 #### How to use
 
