@@ -2,11 +2,11 @@ All key bindings are configurable, you can change default key bindings or create
 
 I have customized the following key bindings.
 
-`Ctrl` `b` on Windows/Linux and `Super` `b` on OS X  = `<strong>selection</strong>`
-
-`Ctrl` `i` on Windows/Linux and `Super` `i` on OS X = `<em>selection</em>`
-
-`Ctrl` `u` on Windows/Linux and `Super` `u` on OS X = `<u>selection</u>`
+| key binding | description |
+| --- | --- |
+| `Ctrl` `b` on Windows/Linux and `⌘` `b` on OS X  | `<strong>selection</strong>` |
+| `Ctrl` `i` on Windows/Linux and `⌘` `i` on OS X | `<em>selection</em>` |
+| `Ctrl` `u` on Windows/Linux and `⌘` `u` on OS X | `<u>selection</u>` |
 
 
 ### How to use
@@ -23,30 +23,33 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 
 #### Workspace
 
-* `f11` = full screen
-* `shift` `f11` = distract mode
-* `alt` `shift` `2` = Layout in 2 columns
-* `alt` `shift` `8` = Layout in 2 rows
+| key binding | description |
+| --- | --- |
+| `f11` | full screen |
+| `shift` `f11` | distract mode |
+| `alt` `shift` `2` | Layout in 2 columns |
+| `alt` `shift` `8` | Layout in 2 rows |
 
 #### Selection
 
-* `Ctrl` `d` on Windows/Linux, or `Command` `d` on OS X = Quick Add Next.
-* `Click the word` `Alt` `F3` on Windows/Linux, or `Click the word` `Ctrl` `Command` `g` on OS X = Find All
-    ![Alt text](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/quick-find-all.gif)
-* `Ctrl` `Shift` `l` or `Command` `Shift` `l` on OS X = Splitting the Selection into Lines
-* `Ctrl` `k`, `Ctrl` `d` on Windows/Linux, or `Command` `k` `Command` `d` on OS X = Quick Skip Next
-    * if you go too far, use Undo Selection (`Ctrl` `u`, or `Command` `u` on OS X) to step backwards
-* `ctrl` `shift` `a` = Expand selection to tag
-* `ctrl` `k` `ctrl` `space` = Set Mark
-* `ctrl` `k` `ctrl` `x` = Swap with Mark
-* `ctrl` `r` = Jump to any heading in the document or the project and see the indentation level
+| key binding | description |
+| --- | --- |
+| `Ctrl` `d` on Windows/Linux, or `Command` `d` on OS X | Quick Add Next. |
+| `Click the word` `Alt` `F3` on Windows/Linux, or `Click the word` `Ctrl` `Command` `g` on OS X | Find All |
+| | ![Alt text](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/quick-find-all.gif) |
+| `Ctrl` `Shift` `l` or `Command` `Shift` `l` on OS X | Splitting the Selection into Lines |
+| `Ctrl` `k`, `Ctrl` `d` on Windows/Linux, or `Command` `k` `Command` `d` on OS X | Quick Skip Next |
+| `Ctrl` `u` or `Command` `u` on OS X | If you go too far, use Undo Selection to step backwards |
+| `ctrl` `shift` `a` | Expand selection to tag |
 
-<!-- https://gist.github.com/eteanga/1736542 -->
 
 #### Utilities
 
 | key binding | description |
 | --- | --- |
+| `ctrl` `k` `ctrl` `space` | Set Mark |
+| `ctrl` `k` `ctrl` `x` | Swap with Mark |
+| `ctrl` `r` | Jump to any heading in the document or the project and see the indentation level |
 | `ctrl` `x` | cut the line |
 | `ctrl` `k` `k` | delete from cursor to end of line |
 | `ctrl` `k`, `ctrl` `v` | Paste History |
@@ -54,3 +57,5 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 
 
 ### [Keymaps](https://github.com/MiroHibler/sublime-keymaps)
+
+[More key bindings](https://gist.github.com/eteanga/1736542)
