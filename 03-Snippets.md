@@ -6,7 +6,7 @@ The snippets are triggered with the `tab` key after the snippet access string.
 
 When you write `jquery` and press `tab`, the Sublime Text identifies you need snippet `jQuery Fallback` and replaces the entire access sequence throughout the template. You can still edit some parts of the template by pressing `tab` to pass between the editable parts.
 
-![Snippets Usage Example](Screenshots/snippet.gif)
+![Snippets Usage Example](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/snippet.gif)
 
 ### [Comment Snippets](https://github.com/hachesilva/Comment-Snippets)
 
