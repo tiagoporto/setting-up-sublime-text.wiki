@@ -39,7 +39,7 @@ Autocomplete filenames and paths in HTML and CSS.
 
 * In the file press `ctrl` `space`
 
-![Screenshot AutoFileName screenshots](Screenshots/AutoFileName.png)
+![Screenshot AutoFileName screenshots](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/AutoFileName.png)
 
 #### Inserting markdown and stylus in the scope
 
@@ -63,7 +63,7 @@ Finds and highlights matching brackets such as: [], (), {}, "", '', <tag></tag>,
 
 Highlight trailing spaces and delete them in a flash!
 
-![Screenshot TrailingSpaces](Screenshots/TrailingSpaces.png "")
+![Screenshot TrailingSpaces](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/TrailingSpaces.png "")
 
 #### Setting Trim On Save
 
@@ -157,7 +157,7 @@ Useful for quick check CSS property support on the [Can I Use site](http://caniu
 * Type `gulp`
 * Select the task to run
 
-![gulp screenshot](Screenshots/gulp.png)
+![gulp screenshot](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/gulp.png)
 
 See the documentation on [sublime-gulp](https://github.com/NicoSantangelo/sublime-gulp) to snippets.
 
@@ -165,7 +165,7 @@ See the documentation on [sublime-gulp](https://github.com/NicoSantangelo/sublim
 
 > A simple key-binding for aligning multi-line and multiple selections.
 
-![Alignment Screenshot](Screenshots/Alignment.gif)
+![Alignment Screenshot](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/Alignment.gif)
 
 #### How to use
 
