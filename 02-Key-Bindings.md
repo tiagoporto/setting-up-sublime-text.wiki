@@ -1,4 +1,4 @@
-## Key Bindings
+## Useful Key Bindings
 
 If you're like me and always confused with a lot of key bindings, it's for us. A list of useful shortcuts.
 
