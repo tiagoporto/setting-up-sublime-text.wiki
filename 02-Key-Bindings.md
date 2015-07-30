@@ -1,4 +1,4 @@
-## Reminders
+## Key Bindings
 
 If you're like me and always confused with a lot of key bindings, it's for us. A list of useful shortcuts.
 
@@ -23,7 +23,6 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `Ctrl` `u` or `Command` `u` on OS X | If you go too far, use Undo Selection to step backwards |
 | `ctrl` `shift` `a` | Expand selection to tag |
 
-
 ### Utilities
 
 | key binding | description |
@@ -36,10 +35,9 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `ctrl` `k`, `ctrl` `v` | Paste History |
 | `ctrl` `shift` `t` | Reopen Closed Tab |
 
-
 [More key bindings](https://gist.github.com/eteanga/1736542)
 
-## Customizing key bindings
+## Custom key bindings
 
 All key bindings are configurable, you can change default key bindings or create new.
 
@@ -50,7 +48,6 @@ I have customized the following key bindings.
 | `Ctrl` `b` on Windows/Linux and `⌘` `b` on OS X  | `<strong>selection</strong>` |
 | `Ctrl` `i` on Windows/Linux and `⌘` `i` on OS X | `<em>selection</em>` |
 | `Ctrl` `u` on Windows/Linux and `⌘` `u` on OS X | `<u>selection</u>` |
-
 
 ### How to use
 
