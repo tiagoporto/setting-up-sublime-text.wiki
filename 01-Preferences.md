@@ -39,8 +39,7 @@ You can set your preferences like, font size, margin, theme and more in `Prefere
 }
 ```
 
-
-### Font
+## Font
 
 You can change the default font used in sublime.
 
@@ -62,7 +61,7 @@ If you like more control over typography, the [Input Font](http://input.fontbure
 [Input Family with Monaco Preset](http://input.fontbureau.com/download/index.html?family=InputMono&width=300&weight=400&line-height=1.3&a=ss&g=ss&i=serifs_round&l=serifs_round&zero=slash&asterisk=0&braces=straight&preset=monaco)
 
 
-### Theme and Color Schema
+## Theme and Color Schema
 
 If you don't like of the Monokai, the default theme of Sublime you can change it. By default Sublime there are some fews options.
 
@@ -70,17 +69,18 @@ If you don't like of the Monokai, the default theme of Sublime you can change it
 
 You also download a theme by Package Control.
 
-#### [colorsublime](http://colorsublime.com/)
+[colorsublime](http://colorsublime.com/)
+
 This is a good plugin that help you to preview themes before install.
 
-#### Creating your own Sublime Text theme
+### Creating your own Sublime Text theme
 
 On the other hand, may you want your own theme.
 
-##### [tmtheme-editor](http://tmtheme-editor.herokuapp.com/)
+[tmtheme-editor](http://tmtheme-editor.herokuapp.com/)
 
 This is a web editor that you can make your theme and donwload.
 
-##### [ColorSchemeEditor](https://github.com/bobef/ColorSchemeEditor)
+[ColorSchemeEditor](https://github.com/bobef/ColorSchemeEditor)
 
 This package helps you edit a theme directly in the Sublime Text.
