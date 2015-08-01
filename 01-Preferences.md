@@ -39,6 +39,12 @@ You can set your preferences like, font size, margin, theme and more in `Prefere
 }
 ```
 
+If you use retina or HiDPI screen, you can use this settings and your text will become crisp and readable!
+
+```json
+    "font_options": ["gray_antialias"]
+```
+
 ## Font
 
 You can change the default font used in sublime.
