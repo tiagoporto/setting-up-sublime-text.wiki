@@ -60,3 +60,5 @@ Download the file and save on the right folder
 ## Packages
 
 [Keymaps](https://github.com/MiroHibler/sublime-keymaps)
+
+[Find Key Conflicts](https://github.com/skuroda/FindKeyConflicts)
