@@ -66,6 +66,12 @@ If you like more control over typography, the [Input Font](http://input.fontbure
 
 [Input Family with Monaco Preset](http://input.fontbureau.com/download/index.html?family=InputMono&width=300&weight=400&line-height=1.3&a=ss&g=ss&i=serifs_round&l=serifs_round&zero=slash&asterisk=0&braces=straight&preset=monaco)
 
+### Other suggestions
+
+[Monoid](http://larsenwork.com/monoid/)
+
+[Source Code Pro](https://github.com/adobe-fonts/source-code-pro)
+
 
 ## Theme and Color Schema
 
