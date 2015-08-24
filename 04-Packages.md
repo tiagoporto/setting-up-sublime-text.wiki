@@ -195,6 +195,8 @@ Coding style formatter for CSS.
 
 ### [Icon-Fonts-Sublime-Text](https://github.com/idleberg/Icon-Fonts-Sublime-Text)
 
+### [SVG Icon](https://github.com/s10wen/Sublime-Text-SVG-Icon-Snippets)
+
 ### [Ionic Framework](https://github.com/imsingh/ionic-sublime-plugin)
 
 ### [![GhostText for Sublime Text](https://raw.githubusercontent.com/Cacodaimon/GhostText-for-Chrome/master/promo/gt_banner-for-sublimetext.png)](https://github.com/Cacodaimon/GhostText-for-SublimeText)
