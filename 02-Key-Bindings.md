@@ -22,6 +22,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `Ctrl` `k`, `Ctrl` `d` on Windows/Linux, or `Command` `k` `Command` `d` on OS X | Quick Skip Next |
 | `Ctrl` `u` or `Command` `u` on OS X | If you go too far, use Undo Selection to step backwards |
 | `ctrl` `shift` `a` | Expand selection to tag |
+| `⌘` `Ctrl` `↑` or `↓` OR `Ctrl` `Shift` `↑` or `↓` | ![Line Bubbling](http://wesbos.github.io/Sublime-Text-Power-User-Talk/images/bubble.gif) |
 
 ### Utilities
 
@@ -34,6 +35,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `ctrl` `k` `k` | delete from cursor to end of line |
 | `ctrl` `k`, `ctrl` `v` | Paste History |
 | `ctrl` `shift` `t` | Reopen Closed Tab |
+
 
 [More key bindings](https://gist.github.com/eteanga/1736542)
 
