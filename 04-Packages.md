@@ -109,6 +109,18 @@ The key bindings that plugin, use some of the same useful standards key bindins 
 
 * Menu Option `tools -> color highlighter -> Disable default keybindings`
 
+
+![ColorHighlighter](https://packagecontrol.io/readmes/img/69aa4c77d00ccb820f0bd59afea788cc6d5526b4.png)
+
+* Menu Preferences -> Package Settings -> Color Highlighter -> Settings – User
+```
+{
+    "ha_style": "filled"
+}
+```
+
+
+
 ### [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
 
 Good plugin to help write documentation in __JavaScript__, __PHP__, __CofeeScript__, ...
