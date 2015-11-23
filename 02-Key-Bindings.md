@@ -28,7 +28,8 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 
 | key binding | description |
 | --- | --- |
-| `ctrl` `k` `ctrl` `space` | Set Mark |
+| ctrl + shift + ç | Delete tag |
+ctrl` `k` `ctrl` `space` | Set Mark |
 | `ctrl` `k` `ctrl` `x` | Swap with Mark |
 | `ctrl` `r` | Jump to any heading in the document or the project and see the indentation level |
 | `ctrl` `x` | cut the line |
