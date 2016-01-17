@@ -119,6 +119,11 @@ The key bindings that plugin, use some of the same useful standards key bindins 
 }
 ```
 
+### Move Tab
+
+Plugin for Sublime Text to move tabs around with keyboard shortcut
+
+![Move tab](https://s3.amazonaws.com/f.cl.ly/items/3G193M3e3h2f141H3O1U/Screen%20Recording%202016-01-14%20at%2009.43%20AM.gif)
 
 
 ### [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
