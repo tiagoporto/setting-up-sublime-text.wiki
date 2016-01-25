@@ -23,6 +23,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `Ctrl` `u` or `Command` `u` on OS X | If you go too far, use Undo Selection to step backwards |
 | `ctrl` `shift` `a` | Expand selection to tag |
 | `⌘` `Ctrl` `↑` or `↓` OR `Ctrl` `Shift` `↑` or `↓` | ![Line Bubbling](https://github.com/wesbos/Sublime-Text-Power-User-Talk/raw/gh-pages/images/bubble.gif) |
+| `Ctrl` `shift` `w` OR `Ctrl` `alt` `enter` | wrap selection with tag |
 
 ### Utilities
 
