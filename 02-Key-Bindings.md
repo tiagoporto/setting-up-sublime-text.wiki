@@ -16,10 +16,10 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 
 ### Workspace
 
-|  Win & Linux | Mac OS | description |
+| Win & Linux | Mac OS | description |
 | --- | --- | --- |
 | `f11` | |  Full screen |
-|  `shift` `f11` | | Distract mode |
+| `shift` `f11` | | Distract mode |
 | `alt` `shift` `2` | | Layout in 2 columns |
 | `alt` `shift` `8` | | Layout in 2 rows |
 
@@ -61,7 +61,7 @@ All key bindings are configurable, you can change default key bindings or create
 I have customized the following key bindings.
 
 | Win & Linux | Mac OS | description |
-| --- | --- | --|
+| --- | --- | --- |
 | `Ctrl` `b` | `⌘` `b` | `<strong>selection</strong>` |
 | `Ctrl` `i` | `⌘` `i` | `<em>selection</em>` |
 | `Ctrl` `u` | `⌘` `u` | `<u>selection</u>` |
