@@ -10,6 +10,9 @@
 * [Packages](#packages)
     - [Comment Snippets](#comment-snippets)
     - [Front-end Project Snippets](#front-end-project-snippets)
+    - [Ionic Framework](#ionic-framework)
+    - [Svg Icon](#svg-icon)
+    - [Icon-Fonts-Sublime-Text](#icon-fonts-sublime-text)
 
 ## What's snippets?
 
@@ -184,3 +187,25 @@ To use write `readme` and press `tab`.
 A lot of useful front-end snippets
 
 ![Front-end Project Snippets examples](https://cloud.githubusercontent.com/assets/1963897/12625364/a94decc8-c51a-11e5-8546-ca331af65982.gif)
+
+### [Ionic Framework](https://github.com/imsingh/ionic-sublime-plugin)
+
+Snippets for Ionic Framework
+
+
+
+### [SVG Icon](https://github.com/s10wen/Sublime-Text-SVG-Icon-Snippets)
+
+> A collection of SVG icon snippets
+
+![Svg printscreen](https://camo.githubusercontent.com/ec5b66022217a1041f472bafe7bd752d4d4df5b7/687474703a2f2f672e7265636f726469742e636f2f4a62797374385953736a2e676966)
+![Svg printscreen](https://raw.githubusercontent.com/s10wen/Sublime-Text-SVG-Icon-Snippets/master/images/icons-preview.png)
+
+
+
+
+## [Icon Fonts Sublime Text](https://github.com/idleberg/Icon-Fonts-Sublime-Text)
+
+> Completions for popular icon fonts such as Font Awesome, Glyphicons and many more!
+
+![Icon fonts print](https://raw.github.com/idleberg/Icon-Fonts-Sublime-Text/master/screenshot.gif)
