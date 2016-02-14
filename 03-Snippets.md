@@ -182,3 +182,5 @@ To use write `readme` and press `tab`.
 ### [Front-end Project Snippets](https://github.com/brazilian-dev/sublime-front-end-snippets)
 
 A lot of useful front-end snippets
+
+![Front-end Project Snippets examples](https://cloud.githubusercontent.com/assets/1963897/12625364/a94decc8-c51a-11e5-8546-ca331af65982.gif)

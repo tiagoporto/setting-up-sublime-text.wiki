@@ -43,6 +43,8 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | Win & Linux | Mac OS | description |
 | --- | --- | --- |
 | `ctrl` `shift` `ç` | | Delete tag |
+| `ctrl` `enter` | `command` `enter` | Insert a new line after the current paragraph and jump to it |
+| `ctrl` `shift` `enter` | `command` `shift` `enter` | Insert a new line before the current paragraph and jump to it |
 | `ctrl` `k`, `ctrl` `space` | | Set Mark |
 | `ctrl` `k`, `ctrl` `x` | | Swap with Mark |
 | `ctrl` `r` | | Jump to any heading in the document or the project and see the indentation level |
@@ -50,9 +52,13 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `ctrl` `k` `k` | | Delete from cursor to end of line |
 | `ctrl` `k`, `ctrl` `v` | | Paste History |
 | `ctrl` `shift` `t` | | Reopen Closed Tab |
+| `ctrl` `shift` `alt` `p` | | Get the syntax scope, useful when creating snippets |
 
 
-[More key bindings](https://gist.github.com/eteanga/1736542)
+[Sublime Text Keyboard Shortcut Cheat Sheet](http://sweetme.at/2013/08/08/sublime-text-keyboard-shortcuts/)
+
+[Sublime Text 2 – Useful Shortcuts (PC)](https://gist.github.com/eteanga/1736542)
+
 
 ## Custom key bindings
 
