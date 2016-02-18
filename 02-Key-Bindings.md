@@ -33,6 +33,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `Ctrl` `k`, <br> `Ctrl` `d` | `Command` `k`, <br> `Command` `d` | Quick Skip Next |
 | `Ctrl` `u` | `Command` `u` | If you go too far, use Undo Selection to step backwards |
 | `ctrl` `shift` `a` | `Ctrl` `Shift` `w` | Expand selection to tag |
+| Click on the text `alt` `f3` | Click on the text `Ctrl` `Command` `g` | Expand selection to tag |
 | `Ctrl` `Shift` `↑` or `↓` | `⌘` `Ctrl` `↑`  or `↓` | <img src="https://github.com/wesbos/Sublime-Text-Power-User-Talk/raw/gh-pages/images/bubble.gif" width="450"> |
 | `Ctrl` `shift` `w` | `Ctrl` `alt` `enter` | wrap selection with tag |
 
