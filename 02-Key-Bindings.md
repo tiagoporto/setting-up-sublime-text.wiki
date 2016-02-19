@@ -18,10 +18,10 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 
 | Win & Linux | Mac OS | description |
 | --- | --- | --- |
-| `f11` | |  Full screen |
-| `shift` `f11` | | Distract mode |
-| `alt` `shift` `2` | | Layout in 2 columns |
-| `alt` `shift` `8` | | Layout in 2 rows |
+| `f11` |`Ctrl` `Command` `f` |  Full screen |
+| `shift` `f11` | `Ctrl` `Command` `shift` `f` | Distract mode |
+| `alt` `shift` `2` | `command` `option` `2`| Layout in 2 columns |
+| `alt` `shift` `8` | `command` `option` `shift` `2` | Layout in 2 rows |
 
 ### Selection
 
