@@ -48,10 +48,10 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `ctrl` `shift` `enter` | `command` `shift` `enter` | Insert a new line before the current paragraph and jump to it |
 | `ctrl` `k`, `ctrl` `space` | | Set Mark |
 | `ctrl` `k`, `ctrl` `x` | `command` `k`, `command` `x` | Swap with Mark |
-| `ctrl` `r` | | Jump to any heading in the document or the project and see the indentation level |
+| `ctrl` `r` | `command` `r` | Jump to any heading in the document or the project and see the indentation level |
 | `ctrl` `x` | `command` `x`| Cut the line |
 | `ctrl` `k` `k` | `command` `k` `k`| Delete from cursor to end of line |
-| `ctrl` `k`, `ctrl` `v` | | Paste History |
+| `ctrl` `k`, `ctrl` `v` | `command` `k`, `command` `v` | Paste History |
 | `ctrl` `shift` `t` | `command` `shift` `t` | Reopen Closed Tab |
 | `ctrl` `shift` `alt` `p` | | Get the syntax scope, useful when creating snippets |
 
