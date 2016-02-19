@@ -53,12 +53,14 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `ctrl` `k` `k` | `command` `k` `k`| Delete from cursor to end of line |
 | `ctrl` `k`, `ctrl` `v` | `command` `k`, `command` `v` | Paste History |
 | `ctrl` `shift` `t` | `command` `shift` `t` | Reopen Closed Tab |
-| `ctrl` `shift` `alt` `p` | | Get the syntax scope, useful when creating snippets |
+| `ctrl` `shift` `alt` `p` | `Ctrl` `shift` `p` | Get the syntax scope, useful when creating snippets |
 
 
 [Sublime Text Keyboard Shortcut Cheat Sheet](http://sweetme.at/2013/08/08/sublime-text-keyboard-shortcuts/)
 
 [Sublime Text 2 – Useful Shortcuts (PC)](https://gist.github.com/eteanga/1736542)
+
+[keyboard shortcuts osx](http://docs.sublimetext.info/en/latest/reference/keyboard_shortcuts_osx.html)
 
 
 ## Custom key bindings
