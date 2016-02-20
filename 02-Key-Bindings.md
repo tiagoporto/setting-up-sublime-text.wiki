@@ -41,7 +41,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 ### Emmet 
 | Win & Linux | Mac OS | description |
 | --- | --- | --- |
-| `Ctrl` `shift` `^` | `Command` `shift` `k` | Quick Add Next. |
+| `Ctrl` `shift` `^` | `Command` `shift` `k` | Rename both opening and closing html tag. |
 
 
 ### Utilities
