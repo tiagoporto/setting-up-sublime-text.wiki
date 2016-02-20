@@ -38,6 +38,11 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `Ctrl` `alt` `enter` | `Ctrl` `alt` `enter` `Ctrl` `shift` `w` | wrap selection with tag |
 
 
+### Emmet 
+| Win & Linux | Mac OS | description |
+| --- | --- | --- |
+| `Ctrl` `shift` `^` | `Command` `shift` `k` | Quick Add Next. |
+
 
 ### Utilities
 
