@@ -9,6 +9,14 @@ This package adds autocompletion for JavaScript codes.
 
 ![JavaScript Completions Example](https://camo.githubusercontent.com/f5fd60fb5e665a60891f04415afa3197965850c9/687474703a2f2f6935372e74696e797069632e636f6d2f3576363569612e676966)
 
+### [Babel Sublime](https://github.com/babel/babel-sublime)
+
+> Syntax definitions for ES6 JavaScript with React JSX extensions.
+
+### [Babel Sublime Snippets](https://github.com/babel/babel-sublime-snippets)
+
+Next generation JavaScript and React snippets.
+
 ## [![Jquery](http://upload.wikimedia.org/wikipedia/en/thumb/9/9e/JQuery_logo.svg/200px-JQuery_logo.svg.png)](https://jquery.com/)
 
 ### [jQuery Package for Sublime Text](https://github.com/SublimeText/jQuery)
