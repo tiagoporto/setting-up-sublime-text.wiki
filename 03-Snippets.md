@@ -162,6 +162,32 @@ To use write `project-header` and press `tab`.
 */
 ```
 
+#### [Changelog](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Snippets/Changelog.sublime-snippet)
+
+To use write `changelog` and press `tab`.
+
+```markdown
+## [Unreleased0.1.0] - year-month-day
+
+### Added
+- New features.
+
+### Changed
+- Changes in existing functionality.
+
+### Fixed
+- Any bug fixes.
+
+### Removed
+- Deprecated features removed in this release.
+
+### Deprecated
+- For once-stable features removed in upcoming releases.
+
+### Security
+- To invite users to upgrade in case of vulnerabilities.
+```
+
 
 #### [Readme](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Snippets/Readme%20File.sublime-snippet)
 
