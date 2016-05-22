@@ -5,6 +5,7 @@ There are a lot of custom packages to install, you can install packages to your 
 ## Packages
 * [Package Control](#package-control)
 * [SideBarEnhancements](#sidebarenhancements)
+* [Prettify HTML CSS JS](https://github.com/victorporof/Sublime-HTMLPrettify)
 * [AutoFileName](#autofilename)
 * [Tag](#tag)
 * [Bracket Highlighter](#bracket-highlighter)
@@ -54,6 +55,10 @@ Go to [installation page](https://packagecontrol.io/installation)
 Provides enhancements to the operations on Sidebar of Files and Folders, like: new file/folder, edit, open/run, reveal, find in selected/parent/project, cut, copy, paste, paste in parent, rename, move, delete, refresh...
 
 ![screenshot sidebarEnhancements](http://dl.dropbox.com/u/43596449/tito/sublime/SideBar/screenshot.png)
+
+## [Prettify HTML CSS JS](https://github.com/victorporof/Sublime-HTMLPrettify)
+
+Format HTML, CSS, JavaScript and JSON code.
 
 ## [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 
