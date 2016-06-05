@@ -28,6 +28,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | Win & Linux | Mac OS | description |
 | --- | --- | --- |
 | `Ctrl` `d` | `Command` `d` | Quick Add Next. |
+| `Ctrl` `l` | `Command` `l` | select the entire line. |
 | `Click the word` <br> `Alt` `F3` | `Click the word` <br> `Ctrl` `Command` `g` | Find All <br> <img src="https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Screenshots/quick-find-all.gif" width="450" > |
 | `Ctrl` `Shift` `l` | `Command` `Shift` `l` | Splitting the Selection with a cursor at the end of each line |
 | `Ctrl` `k`, <br> `Ctrl` `d` | `Command` `k`, <br> `Command` `d` | Quick Skip Next |
