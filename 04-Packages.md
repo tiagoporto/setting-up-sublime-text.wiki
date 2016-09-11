@@ -106,7 +106,7 @@ Highlight trailing spaces and delete them in a flash!
     * ` ~/Library/Application Support/Sublime Text 3` in OS X.
 
 
-## ![Emmet Logo](http://emmet.io/i/logo.svg) [Emmet](http://emmet.io/)
+## ![Emmet Logo](http://emmet.io/i/logo.svg)[Emmet](http://emmet.io/)
 
 Emmet is the most essential plugin for web-developers, it helps you write HTML and CSS code easily, expanding simple abbreviations into complex code snippets.
 
