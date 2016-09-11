@@ -5,7 +5,7 @@ There are a lot of custom packages to install, you can install packages to your 
 ## Packages
 * [Package Control](#package-control)
 * [SideBarEnhancements](#sidebarenhancements)
-* [Prettify HTML CSS JS](https://github.com/victorporof/Sublime-HTMLPrettify)
+* [Prettify HTML CSS JS](#prettify-html-css-js)
 * [AutoFileName](#autofilename)
 * [Tag](#tag)
 * [Bracket Highlighter](#bracket-highlighter)
