@@ -273,7 +273,7 @@ Coding style formatter for CSS.
 
 
 
-## [![GhostText for Sublime Text](https://raw.githubusercontent.com/GhostText/GhostText/master/promo/gt_banner.png)](https://github.com/Cacodaimon/GhostText-for-SublimeText)
+## [<img src="https://raw.githubusercontent.com/GhostText/GhostText/master/promo/gt_banner.png" alt="Ghost Text Logo" width="50">](https://github.com/Cacodaimon/GhostText-for-SublimeText)
 
 > Allows live editing of Chrome text area or JS Code editor content with Sublime Text.
 
