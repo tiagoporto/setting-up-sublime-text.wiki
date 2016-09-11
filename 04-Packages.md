@@ -14,6 +14,7 @@ There are a lot of custom packages to install, you can install packages to your 
 * [Emmet LiveStyle](#emmet-liveStyle)
 * [Color Picker](#color-picker)
 * [ColorHighlighter](#colorhighlighter)
+* [Color Helper](#color-helper)
 * [Move Tab](#movetab)
 * [DocBlockr](#docblockr)
 * [EditorConfig](#editorconfig)
@@ -155,6 +156,11 @@ The key bindings that plugin, use some of the same useful standards key bindins 
     "ha_style": "filled"
 }
 ```
+
+## [Color Hleper](https://github.com/facelessuser/ColorHelper)
+
+Sublime plugin that provides helpful color tooltips
+
 
 ## [Move Tab](https://github.com/SublimeText/MoveTab)
 
