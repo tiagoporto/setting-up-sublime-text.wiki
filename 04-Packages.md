@@ -245,7 +245,7 @@ Useful for quick check CSS property support on the [Can I Use site](http://caniu
 
 
 
-## [![CSS Comb Logo](https://raw.githubusercontent.com/csscomb/csscomb.js/master/logo.png)CSS Comb](http://csscomb.com/)
+## ![CSS Comb Logo](https://raw.githubusercontent.com/csscomb/csscomb.js/master/logo.png)[CSS Comb](http://csscomb.com/)
 
 Coding style formatter for CSS.
 
