@@ -124,6 +124,7 @@ Emmet is the most essential plugin for web-developers, it helps you write HTML a
 
 >Changes are transmitted from the editor to the browser and the browser into the editor.
 
+
 ## [Color Picker](http://weslly.github.io/ColorPicker/)
 
 Open a Color Picker in Sublime Text.
@@ -133,7 +134,6 @@ Open a Color Picker in Sublime Text.
 ### How to use
 
 * `ctrl` `shift` `c` on Windows or `command` `shift` `c` on OS X
-
 
 
 
@@ -149,7 +149,6 @@ The key bindings that plugin, use some of the same useful standards key bindins 
 
 * Menu Option `tools -> color highlighter -> Disable default keybindings`
 
-
 * Menu Preferences -> Package Settings -> Color Highlighter -> Settings – User
 ```
 {
@@ -157,7 +156,8 @@ The key bindings that plugin, use some of the same useful standards key bindins 
 }
 ```
 
-## [Color Hleper](https://github.com/facelessuser/ColorHelper)
+
+## [Color Helper](https://github.com/facelessuser/ColorHelper)
 
 Sublime plugin that provides helpful color tooltips
 
