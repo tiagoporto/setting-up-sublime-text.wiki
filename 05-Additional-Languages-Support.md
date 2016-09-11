@@ -15,6 +15,9 @@ JavaScript and CoffeeScript Console snippets
 
 ![Example JavaScript Console snippets](https://raw.githubusercontent.com/caiogondim/js-console-sublime-snippets/master/snippets.gif)
 
+### [JavaScript Snippets for Sublime Build](https://github.com/zenorocha/sublime-javascript-snippets)
+JavaScript & NodeJS Snippets
+
 ### [Babel Sublime](https://github.com/babel/babel-sublime)
 
 > Syntax definitions for ES6 JavaScript with React JSX extensions.
