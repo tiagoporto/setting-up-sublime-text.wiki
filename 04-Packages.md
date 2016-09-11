@@ -26,7 +26,7 @@ There are a lot of custom packages to install, you can install packages to your 
 * [CSS Comb](#css-comb)
 * [Cheat Sheets](#cheat-sheets)
 * [Terminal](#terminal)
-* [GhostText for Sublime Text](#ghostText-for-sublime-text)
+* [GhostText for Sublime Text](#ghost-text)
 
 ## [Package Control](https://sublime.wbond.net/)
 
@@ -223,6 +223,8 @@ FTP, FTPS and SFTP support for Sublime Text.
 
 See the documentation on [sublime-gulp](https://github.com/NicoSantangelo/sublime-gulp) to snippets.
 
+
+
 ## [Alignment](https://github.com/wbond/sublime_alignment)
 
 > A simple key-binding for aligning multi-line and multiple selections.
@@ -272,7 +274,7 @@ Coding style formatter for CSS.
     This key binding is the same of the default sublime reopen closed tab, I prefer to switch to `alt` `shift` `t`.
 
 
-## [![Ghost Text](https://github.com/GhostText/GhostText/blob/master/promo/gt_original.png)](https://github.com/Cacodaimon/GhostText-for-SublimeText)
+## <img src="https://github.com/GhostText/GhostText/blob/master/promo/gt_original.png" alt="Ghost Text Logo" width="50">[Ghost Text](https://github.com/Cacodaimon/GhostText-for-SublimeText)
 
 > Allows live editing of Chrome text area or JS Code editor content with Sublime Text.
 
