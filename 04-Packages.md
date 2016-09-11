@@ -15,7 +15,7 @@ There are a lot of custom packages to install, you can install packages to your 
 * [Color Picker](#color-picker)
 * [ColorHighlighter](#colorhighlighter)
 * [Color Helper](#color-helper)
-* [Move Tab](#movetab)
+* [Move Tab](#move-tab)
 * [DocBlockr](#docblockr)
 * [EditorConfig](#editorconfig)
 * [SFTP](#sftp)
@@ -181,7 +181,7 @@ Good plugin to help write documentation in __JavaScript__, __PHP__, __CofeeScrip
 
 
 
-## ![EditorConfig Logo](http://editorconfig.org/logo.png) [EditorConfig](http://editorconfig.org/)
+## ![EditorConfig Logo](http://editorconfig.org/logo.png)[EditorConfig](http://editorconfig.org/)
 
 > EditorConfig helps developers define and maintain consistent coding styles between different editors and IDEs. The EditorConfig project consists of __a file format__ for defining coding styles and a collection of __text editor plugins__ that enable editors to read the file format and adhere to defined styles.
 
