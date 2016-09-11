@@ -22,8 +22,8 @@ There are a lot of custom packages to install, you can install packages to your 
 * [SublimeServer](#sublimeserver)
 * [Gulp](#gulp)
 * [Alignment](#alignment)
-* [Can I Use](#caniuse)
-* [CSS Comb](#csscomb)
+* [Can I Use](#can-i-use)
+* [CSS Comb](#css-comb)
 * [Cheat Sheets](#cheat-sheets)
 * [Terminal](#terminal)
 * [GhostText for Sublime Text](#ghostText-for-sublime-text)
@@ -207,7 +207,7 @@ FTP, FTPS and SFTP support for Sublime Text.
 > Turn you Sublime Text editor into a HTTP server
 
 
-## <img src="https://raw.githubusercontent.com/gulpjs/artwork/master/gulp.png" alt="gulpjs Logo" width="50"> [gulp](https://github.com/NicoSantangelo/sublime-gulp)
+## <img src="https://raw.githubusercontent.com/gulpjs/artwork/master/gulp.png" alt="gulpjs Logo" width="50">[gulp](https://github.com/NicoSantangelo/sublime-gulp)
 
 > A Gulp task runner with snippets.
 
@@ -245,7 +245,7 @@ Useful for quick check CSS property support on the [Can I Use site](http://caniu
 
 
 
-## [![CSS Comb Logo](https://raw.githubusercontent.com/csscomb/csscomb.js/master/logo.png) CSS Comb](http://csscomb.com/)
+## [![CSS Comb Logo](https://raw.githubusercontent.com/csscomb/csscomb.js/master/logo.png)CSS Comb](http://csscomb.com/)
 
 Coding style formatter for CSS.
 
