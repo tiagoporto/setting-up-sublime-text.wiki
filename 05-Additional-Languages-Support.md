@@ -29,6 +29,9 @@ Next generation JavaScript and React snippets.
 
 Provides syntax highlighting for jquery and snippets with methods.
 
+## [Handlebars](https://github.com/daaain/Handlebars)
+
+Fullest [Handlebars.js](http://handlebarsjs.com/) templating support
 
 ## [<img src="https://angularjs.org/img/AngularJS-large.png" alt="Angular JS Logo" width="200">](https://angularjs.org/)
 
