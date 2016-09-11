@@ -8,6 +8,7 @@ There are a lot of custom packages to install, you can install packages to your 
 * [Prettify HTML CSS JS](#prettify-html-css-js)
 * [AutoFileName](#autofilename)
 * [Tag](#tag)
+* [Bracket Guard](#bracket-guard)
 * [Bracket Highlighter](#bracket-highlighter)
 * [Trailing Spaces](#trailing-spaces)
 * [Emmet](#emmet)
@@ -28,12 +29,12 @@ There are a lot of custom packages to install, you can install packages to your 
 * [Terminal](#terminal)
 * [GhostText for Sublime Text](#ghost-text)
 
+
 ## [Package Control](https://sublime.wbond.net/)
 
 Package Control manage all packages, makes it simple to find, install, remove and keep packages up-to-date.
 
 Go to [installation page](https://packagecontrol.io/installation)
-
 
 ### How to use
 
@@ -51,15 +52,21 @@ Go to [installation page](https://packagecontrol.io/installation)
 * Select `Package Control: Remove Package`
 * Find the package you want to remove
 
+
+
 ## [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
 
 Provides enhancements to the operations on Sidebar of Files and Folders, like: new file/folder, edit, open/run, reveal, find in selected/parent/project, cut, copy, paste, paste in parent, rename, move, delete, refresh...
 
 ![screenshot sidebarEnhancements](http://dl.dropbox.com/u/43596449/tito/sublime/SideBar/screenshot.png)
 
+
+
 ## [Prettify HTML CSS JS](https://github.com/victorporof/Sublime-HTMLPrettify)
 
 Format HTML, CSS, JavaScript and JSON code.
+
+
 
 ## [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 
@@ -85,6 +92,10 @@ Provides utilities to work with tags in HTML/XML: "Close tag on slash", "Tag ind
 
 * See the documentation: [https://github.com/SublimeText/Tag](https://github.com/SublimeText/Tag)
 
+
+## [Bracket Guard](https://github.com/philippotto/Sublime-BracketGuard)
+
+Immediately highlights incorrect brackets
 
 
 ## [Bracket Highlighter](https://github.com/facelessuser/BracketHighlighter)
