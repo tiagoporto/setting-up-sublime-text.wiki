@@ -272,8 +272,7 @@ Coding style formatter for CSS.
     This key binding is the same of the default sublime reopen closed tab, I prefer to switch to `alt` `shift` `t`.
 
 
-
-## [<img src="https://raw.githubusercontent.com/GhostText/GhostText/master/promo/gt_banner.png" alt="Ghost Text Logo" width="250">](https://github.com/Cacodaimon/GhostText-for-SublimeText)
+## [![Ghost Text](https://github.com/GhostText/GhostText/blob/master/promo/gt_original.png)](https://github.com/Cacodaimon/GhostText-for-SublimeText)
 
 > Allows live editing of Chrome text area or JS Code editor content with Sublime Text.
 
