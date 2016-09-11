@@ -11,7 +11,7 @@ There are a lot of custom packages to install, you can install packages to your 
 * [Bracket Highlighter](#bracket-highlighter)
 * [Trailing Spaces](#trailing-spaces)
 * [Emmet](#emmet)
-* [Emmet LiveStyle](#emmet-liveStyle)
+* [Emmet LiveStyle](#emmet-livestyle)
 * [Color Picker](#color-picker)
 * [ColorHighlighter](#colorhighlighter)
 * [Color Helper](#color-helper)
