@@ -72,6 +72,8 @@ If you like more control over typography, the [Input Font](http://input.fontbure
 
 [Source Code Pro](https://github.com/adobe-fonts/source-code-pro)
 
+[Fira Code](https://github.com/tonsky/FiraCode)
+
 
 ## Theme and Color Schema
 
