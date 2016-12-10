@@ -56,7 +56,9 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `ctrl` `k`, `ctrl` `x` | `command` `k`, `command` `x` | Swap with Mark |
 | `ctrl` `r` | `command` `r` | Jump to any heading in the document or the project and see the indentation level |
 | `ctrl` `x` | `command` `x`| Cut the line |
-| `ctrl` `k` `k` | `command` `k` `k`| Delete from cursor to end of line |
+
+|  | `command` `delete`| Delete from the cursor to the beginning of the line  https://d3vv6lp55qjaqc.cloudfront.net/items/2z0j1U2B2S3N3G3o3807/Screen%20Recording%202015-08-20%20at%2009.51%20AM.gif |
+| `ctrl` `k` `k` | `command` `k` `k`| Delete from the cursor to the end of the line |
 | `ctrl` `k`, `ctrl` `v` | `command` `k`, `command` `v` | Paste History |
 | `ctrl` `shift` `t` | `command` `shift` `t` | Reopen Closed Tab |
 | `ctrl` `shift` `alt` `p` | `Ctrl` `shift` `p` | Get the syntax scope, useful when creating snippets |
