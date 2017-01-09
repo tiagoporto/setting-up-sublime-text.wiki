@@ -90,6 +90,10 @@ Download the file and save on the right folder
 
 * [Default (OSX).sublime-keymap](https://raw.githubusercontent.com/tiagoporto/setting-up-sublime-text/master/Sublime%20Settings/Default%20(OSX).sublime-keymap) in the folder `~/Library/Application Support/Sublime Text 3/Packages/User` in OS X.
 
+Or just copy and past
+
+`Sublime Text/Preferences/Key Bindings`
+
 ## Packages
 
 ### [Keymaps](https://github.com/MiroHibler/sublime-keymaps)
