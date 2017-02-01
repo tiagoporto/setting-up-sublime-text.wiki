@@ -1,6 +1,6 @@
 > Sublime Text has many different settings to customize its behavior. Settings are changed by editing text files.
 
-You can set your preferences like, font size, margin, theme and more in `Preferences.sublime-settings`. I like to use this options.
+You can set your preferences like, font size, margin, theme and more in `Preferences > Settings > Preferences.sublime-settings — User`. I like to use this options.
 
 ```json
 {
