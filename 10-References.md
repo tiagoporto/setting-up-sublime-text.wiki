@@ -3,3 +3,5 @@
 [Meus plugins favoritos do Sublime Text](https://willianjusten.com.br/meus-plugins-favoritos-do-sublime-text/)
 
 [Writing in Sublime Text](http://hugogiraudel.com/2015/05/18/writing-in-sublime-text/)
+
+[Sublime Text 3: Instalação, utilização e mais 20 plugins essenciais](http://wtricks.com.br/sublime-text-3/)
