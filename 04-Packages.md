@@ -123,14 +123,9 @@ Highlight trailing spaces and delete them in a flash!
 
 Emmet is the most essential plugin for web-developers, it helps you write HTML and CSS code easily, expanding simple abbreviations into complex code snippets.
 
-![Emmet Screenshot](http://media.mediatemple.netdna-cdn.com/wp-content/uploads/2013/03/initializers.gif)
-
-![Emmet Screnshot](http://media.mediatemple.netdna-cdn.com/wp-content/uploads/2013/03/multiplication.gif)
-
 * Watch the demo in [http://emmet.io/](http://emmet.io/)
 * Read this great tutorial: [Goodbye, Zen Coding. Hello, Emmet!](http://www.smashingmagazine.com/2013/03/26/goodbye-zen-coding-hello-emmet/)
 * Learn the syntax in [Cheat Sheet](http://docs.emmet.io/cheat-sheet/)
-
 
 
 ## [Emmet LiveStyle](http://livestyle.emmet.io/install/)
