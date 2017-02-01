@@ -17,6 +17,7 @@ There are a lot of custom packages to install, you can install packages to your 
 * [ColorHighlighter](#colorhighlighter)
 * [Color Helper](#color-helper)
 * [Move Tab](#move-tab)
+* [Inc-Dec-Value](#inc-dec-value)
 * [DocBlockr](#docblockr)
 * [EditorConfig](#editorconfig)
 * [SFTP](#sftp)
@@ -104,6 +105,7 @@ Finds and highlights matching brackets such as: [], (), {}, "", '', <tag></tag>,
 
 ![Screenshot](http://dl.dropbox.com/u/342698/BracketHighlighter/Example1.png )
 
+
 ## [Trailing Spaces](https://github.com/SublimeText/TrailingSpaces)
 
 Highlight trailing spaces and delete them in a flash!
@@ -178,6 +180,14 @@ Sublime plugin that provides helpful color tooltips
 Plugin for Sublime Text to move tabs around with keyboard shortcut
 
 ![Move tab](https://s3.amazonaws.com/f.cl.ly/items/3G193M3e3h2f141H3O1U/Screen%20Recording%202016-01-14%20at%2009.43%20AM.gif)
+
+
+## [Inc-Dec-Value](https://packagecontrol.io/packages/Inc-Dec-Value)
+
+Increase / decrease of numbers, dates, hex color values, etc.
+
+![](https://packagecontrol.io/readmes/img/0d81ce376f1f7be21a06effe832b8fcb5f111397.gif)
+![](https://packagecontrol.io/readmes/img/516fff0d58399a073bc17ff9b8bdc2508c080011.gif)
 
 
 ## [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
