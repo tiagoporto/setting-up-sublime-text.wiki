@@ -74,6 +74,8 @@ If you like more control over typography, the [Input Font](http://input.fontbure
 
 [Fira Code](https://github.com/tonsky/FiraCode)
 
+[Anonymous Pro](http://www.marksimonson.com/fonts/view/anonymous-pro)
+
 
 ## Theme and Color Schema
 
