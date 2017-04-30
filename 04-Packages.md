@@ -62,6 +62,12 @@ Provides enhancements to the operations on Sidebar of Files and Folders, like: n
 ![screenshot sidebarEnhancements](http://dl.dropbox.com/u/43596449/tito/sublime/SideBar/screenshot.png)
 
 
+**Tip** - When a file is open in Sublime Text, open the command palette and type file copy
+
+![screenshot sidebarEnhancements command file copy](http://f.cl.ly/items/3i3u3R4629383t2f3N0r/ss%202015-05-27%20at%203.05.11%20PM.png)
+
+
+
 
 ## [Prettify HTML CSS JS](https://github.com/victorporof/Sublime-HTMLPrettify)
 
