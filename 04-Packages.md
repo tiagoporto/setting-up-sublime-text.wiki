@@ -59,7 +59,7 @@ Go to [installation page](https://packagecontrol.io/installation)
 
 Provides enhancements to the operations on Sidebar of Files and Folders, like: new file/folder, edit, open/run, reveal, find in selected/parent/project, cut, copy, paste, paste in parent, rename, move, delete, refresh...
 
-![screenshot sidebarEnhancements](http://dl.dropbox.com/u/43596449/tito/sublime/SideBar/screenshot.png)
+![screenshot sidebarEnhancements](http://shoogledesigns.com/blog/wp-content/uploads/2012/09/sidebarenhancements3.jpg)
 
 
 **Tip** - When a file is open in Sublime Text, open the command palette and type file copy
