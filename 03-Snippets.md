@@ -28,7 +28,7 @@ When you write `jquery` and press `tab`, the Sublime Text identifies you need sn
 
 ## Creating your own snippets
 
-[Snippets in Sublime Text 2](http://web-design-weekly.com/2012/07/03/snippets-in-sublime-text-2/)
+[Snippets Saved My Life: How Sublime Text 3 Snippets Changed Everything](https://webdevstudios.com/2016/08/16/snippets-saved-life-how-sublime-text-3-snippets-changed-everything/)
 
 
 ### My Snippets
