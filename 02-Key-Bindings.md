@@ -61,6 +61,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `ctrl` `k`, `ctrl` `v` | `command` `k`, `command` `v` | Paste History |
 | `ctrl` `shift` `t` | `command` `shift` `t` | Reopen Closed Tab |
 | `ctrl` `shift` `alt` `p` | `Ctrl` `shift` `p` | Get the syntax scope, useful when creating snippets |
+| `Ctrl` `PgUp` or `PgDn` | `command` `alt` `←` or `→` | Navigate between tabs |
 
 
 [Sublime Text Keyboard Shortcut Cheat Sheet](http://sweetme.at/2013/08/08/sublime-text-keyboard-shortcuts/)
