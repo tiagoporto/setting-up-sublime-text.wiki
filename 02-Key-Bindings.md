@@ -37,6 +37,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | Click on the text `alt` `f3` | Click on the text `Ctrl` `Command` `g` | Search for any instance of the text, disregarding word boundaries. |
 | `Ctrl` `Shift` `↑` or `↓` | `⌘` `Ctrl` `↑`  or `↓` | Line bubbling <img src="https://github.com/wesbos/Sublime-Text-Power-User-Talk/raw/gh-pages/images/bubble.gif" width="450"> |
 | `Ctrl` `alt` `enter` | `Control` `alt` `return` `Ctrl` `shift` `w` | wrap selection with tag |
+| `alt` `F3` | `Command` `Shift` `J` `shift` `w` | Select element |
 
 
 ### Emmet 
