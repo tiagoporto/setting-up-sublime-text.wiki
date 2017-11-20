@@ -35,8 +35,8 @@ There are a lot of custom packages to install, you can install packages to your 
 
 Package Control manage all packages, makes it simple to find, install, remove and keep packages up-to-date.
 
-Go to [installation page](https://packagecontrol.io/installation)
-
+Menu > Tools > Install Package Control
+ 
 ### How to use
 
 #### Installing packages
