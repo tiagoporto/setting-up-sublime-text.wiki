@@ -59,6 +59,7 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `ctrl` `x` | `command` `x`| Cut the line |
 |  | `command` `delete`| Delete from the cursor to the beginning of the line  ![Delete to the beginning of the lin](https://d3vv6lp55qjaqc.cloudfront.net/items/2z0j1U2B2S3N3G3o3807/Screen%20Recording%202015-08-20%20at%2009.51%20AM.gif) |
 | `ctrl` `k` `k` | `command` `k` `k`| Delete from the cursor to the end of the line |
+| `ctrl` `shift` `k` | `control` `shift` `k`| Delete whole line |
 | `ctrl` `j` | `command` `j`| Join the line below your cursor to the one you're currently editing—removing extraneous white space in the process. |
 | `ctrl` `k`, `ctrl` `v` | `command` `k`, `command` `v` | Paste History |
 | `ctrl` `shift` `t` | `command` `shift` `t` | Reopen Closed Tab |
