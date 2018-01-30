@@ -2,13 +2,6 @@ Sublime Text has support for multiple languages, that aren't supported by defaul
 
 ## <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/512px-Unofficial_JavaScript_logo_2.svg.png" alt="JS Logo" width="100"> JavaScript
 
-
-### [JavaScript Completions](https://github.com/pichillilorenzo/JavaScript-Completions)
-
-This package adds autocompletion for JavaScript codes.
-
-![JavaScript Completions Example](https://camo.githubusercontent.com/f5fd60fb5e665a60891f04415afa3197965850c9/687474703a2f2f6935372e74696e797069632e636f6d2f3576363569612e676966)
-
 ### [JavaScript Console snippets](https://github.com/caiogondim/js-console-sublime-snippets)
 
 JavaScript and CoffeeScript Console snippets
