@@ -38,6 +38,8 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 | `Ctrl` `Shift` `↑` or `↓` | `⌘` `Ctrl` `↑`  or `↓` | Line bubbling <img src="https://github.com/wesbos/Sublime-Text-Power-User-Talk/raw/gh-pages/images/bubble.gif" width="450"> |
 | `Ctrl` `alt` `enter` | `Control` `alt` `return` `Ctrl` `shift` `w` | wrap selection with tag |
 | `alt` `F3` | `Command` `Shift` `J` `shift` `w` | Select element |
+| `Ctrl` `/` | `Command` `/` | Comment single line |
+| `Ctrl` `Shift` `/` | `Command` `Option` `/` | Wrap block comments around a selection |
 
 
 ### Emmet 
@@ -77,14 +79,6 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 ## Custom key bindings
 
 All key bindings are configurable, you can change default key bindings or create new.
-
-I have customized the following key bindings.
-
-| Win & Linux | Mac OS | description |
-| --- | --- | --- |
-| `Ctrl` `b` | `⌘` `b` | `<strong>selection</strong>` |
-| `Ctrl` `i` | `⌘` `i` | `<em>selection</em>` |
-| `Ctrl` `u` | `⌘` `u` | `<u>selection</u>` |
 
 ### How to use
 
