@@ -52,6 +52,8 @@ If you're like me and always confused with a lot of key bindings, it's for us. A
 
 | Win & Linux | Mac OS | description |
 | --- | --- | --- |
+| | `command` `k` `command` `2`| Fold Level 2 |
+| | `command` `k` `command` `T`| Fold Tag atrributes |
 | `ctrl` `shift` `ç` | | Delete tag |
 | `ctrl` `enter` | `command` `enter` | Insert a new line after the current paragraph and jump to it |
 | `ctrl` `shift` `enter` | `command` `shift` `enter` | Insert a new line before the current paragraph and jump to it |
