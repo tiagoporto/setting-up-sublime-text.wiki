@@ -49,7 +49,7 @@ If you use retina or HiDPI screen, you can use this settings and your text will 
 
 You can change the default font used in sublime.
 
-Personally I like to use the [Monaco](http://www.gringod.com/2006/11/01/new-version-of-monaco-font/) font.
+Personally I like [Monaco](https://github.com/todylu/monaco.ttf/) font.
 
 ```json
 {
@@ -68,6 +68,7 @@ If you like more control over typography, the [Input Font](http://input.fontbure
 
 ### Other suggestions
 
+[Top 11 Programming Fonts for your Text Editor and Terminal](https://wesbos.com/programming-fonts/)
 [Monoid](http://larsenwork.com/monoid/)
 
 [Source Code Pro](https://github.com/adobe-fonts/source-code-pro)
