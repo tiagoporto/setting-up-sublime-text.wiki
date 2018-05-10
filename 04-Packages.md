@@ -29,6 +29,8 @@ There are a lot of custom packages to install, you can install packages to your 
 * [Cheat Sheets](#cheat-sheets)
 * [Terminal](#terminal)
 * [GhostText for Sublime Text](#ghost-text)
+* [AlignTab](#AlignTab)
+* [More Layouts](#more-layouts)
 
 
 ## [Package Control](https://sublime.wbond.net/)
@@ -309,3 +311,12 @@ Coding style formatter for CSS.
 ### How to use
 
 * In Chrome, click the GhostText button in the upper-right corner to open up Sublime Text.
+
+## [Align​Tab](https://packagecontrol.io/packages/AlignTab)
+> An alignment plugin for Sublime Text using regular expression
+
+![AlignTab plugin Example](https://packagecontrol.io/readmes/img/61debb15bc785505cf7df939edf2cf6c6b77c00b.gif)
+
+
+## [More Layouts](https://packagecontrol.io/packages/More%20Layouts)
+![More layouts plugin example](https://packagecontrol.io/readmes/img/dba5f6b7943c159ddfef2270f5cfccdafa18696b.gif)
