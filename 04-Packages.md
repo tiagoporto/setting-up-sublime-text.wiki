@@ -29,7 +29,7 @@ There are a lot of custom packages to install, you can install packages to your 
 * [Cheat Sheets](#cheat-sheets)
 * [Terminal](#terminal)
 * [GhostText for Sublime Text](#ghost-text)
-* [AlignTab](#AlignTab)
+* [AlignTab](#aligntab)
 * [More Layouts](#more-layouts)
 
 
