@@ -2,7 +2,7 @@
 
 You can set your preferences like, font size, margin, theme and more in `Preferences > Settings > Preferences.sublime-settings — User`. I like to use this options.
 
-```json
+```json5
 {
     // Spacing between the gutter and the text
     "margin": 0,
@@ -51,7 +51,7 @@ You can change the default font used in sublime.
 
 Personally I like [Monaco](https://github.com/todylu/monaco.ttf/) font.
 
-```json
+```json5
 {
     // Set the family Font
     "font_face": "Monaco",
@@ -77,6 +77,7 @@ If you like more control over typography, the [Input Font](http://input.fontbure
 
 [Anonymous Pro](http://www.marksimonson.com/fonts/view/anonymous-pro)
 
+[Hasklig](https://github.com/i-tu/Hasklig)
 
 ## Theme and Color Schema
 
